@@ -1,0 +1,152 @@
+---
+title: "Storefront Design and Customer Experience"
+subtitle: "Shopify Assignment 5"
+author: "Bhamini Raghuram Pillai"
+date: "August 16, 2026"
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 2
+    number-sections: false
+    embed-resources: true
+    code-fold: true
+    code-tools: false
+    code-overflow: wrap
+    smooth-scroll: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+# Introduction
+
+The purpose of this assignment was to improve the design and customer experience of the House of Mira Shopify storefront. The improvements focused on making the homepage more purposeful, strengthening calls to action, improving product presentation, and creating a clearer path from product discovery to purchase.
+
+The goal was to create a storefront that is visually consistent, easy to navigate, and helpful to customers as they move from browsing to product evaluation and purchase.
+
+# Homepage Improvement Evidence
+
+## Featured Essentials Section
+
+The original homepage used the generic heading **"Products"** for the featured product section. I changed the heading to **"Featured Essentials"** to create a stronger merchandising message and make the section feel more intentional. The revised wording helps customers understand that the products shown are selected items rather than simply a general product listing.
+
+### Before
+
+![Original homepage product section labeled "Products".](01_Homepage_Products_Before.png){fig-align="center" width="90%"}
+
+### After
+
+![Updated homepage product section labeled "Featured Essentials".](02_Homepage_Featured_Essentials_After.png){fig-align="center" width="90%"}
+
+This change improves product discovery by giving the section a clearer purpose and making the homepage feel more curated.
+
+## Hero Call-to-Action
+
+The second homepage improvement was changing the hero call-to-action from **"Shop New Arrivals"** to **"Shop Best Sellers."** The revised CTA gives customers a more direct starting point by emphasizing popular products and reducing the effort required to decide where to begin shopping.
+
+### Before
+
+![Original hero section with the "Shop New Arrivals" call-to-action.](03_Homepage_Hero_Before.png){fig-align="center" width="90%"}
+
+### After
+
+![Updated hero section with the "Shop Best Sellers" call-to-action.](04_Homepage_Hero_After.png){fig-align="center" width="90%"}
+
+The updated CTA creates a stronger purchase-oriented path from the homepage into product discovery.
+
+# Collection Page Improvement Evidence
+
+## Accessories Collection
+
+The Accessories collection page was refined as a dedicated browsing destination for customers interested in bags and footwear. The collection page provides a clear category heading, descriptive introductory text, filtering and sorting options, and a focused product grid.
+
+### Before
+
+![Original Accessories collection page.](05_Accessories_Collection_Before.png){fig-align="center" width="90%"}
+
+### After
+
+![Improved Accessories collection page.](06_Accessories_Collection_After.png){fig-align="center" width="90%"}
+
+The collection page supports customer experience by allowing shoppers to move from a broad product category into a focused set of relevant products. This reduces browsing effort and makes category-based shopping more straightforward.
+
+# Product Page Improvement Evidence
+
+## Everyday Blazer
+
+The Everyday Blazer product page was improved to provide a stronger product presentation. The page combines a large product image with the product title, price, purchasing controls, and a concise product description. This layout allows customers to evaluate the product and move toward purchase without unnecessary navigation.
+
+### Before
+
+![Original Everyday Blazer product page.](07_Product_Page_Blazer_Before.png){fig-align="center" width="90%"}
+
+### After
+
+![Improved Everyday Blazer product page.](08_Product_Page_Blazer_After.png){fig-align="center" width="90%"}
+
+The improved presentation makes the product page more visually engaging while keeping the essential purchasing information easy to locate.
+
+## Elegant Midi Dress
+
+The second product-page improvement focused on the product image for the Elegant Midi Dress. The original neutral dress image was replaced with a richer burgundy colorway while maintaining the warm beige, minimalist visual style of the House of Mira storefront.
+
+### Before
+
+![Original Elegant Midi Dress product page.](09_Product_Page_Dress_Before.png){fig-align="center" width="90%"}
+
+### After
+
+![Improved Elegant Midi Dress product page with a burgundy dress image.](10_Product_Page_Dress_After.png){fig-align="center" width="90%"}
+
+The updated imagery creates stronger visual contrast and gives customers a more distinctive representation of the product while maintaining consistency with the overall storefront aesthetic.
+
+# Customer Experience Improvements
+
+## 1. Clearer Homepage Merchandising
+
+The homepage product section was renamed from **"Products"** to **"Featured Essentials."** This makes the section feel more curated and communicates a clearer reason for customers to explore the products displayed.
+
+## 2. Stronger Homepage Call-to-Action
+
+The hero CTA was changed from **"Shop New Arrivals"** to **"Shop Best Sellers."** This provides customers with a more direct entry point into product discovery by highlighting popular products and reducing decision-making effort.
+
+## 3. Improved Product Imagery
+
+Product imagery was improved on the product pages, including the Everyday Blazer and Elegant Midi Dress. The Elegant Midi Dress received a new burgundy product image that provides stronger visual contrast while maintaining the beige and neutral design language of the storefront.
+
+Together, these improvements make the storefront more visually polished and create a clearer path from discovery to product evaluation.
+
+# Customer Journey Reflection
+
+A customer can begin the shopping journey on the House of Mira homepage, where the hero section immediately communicates the store's fashion positioning and provides a clear **"Shop Best Sellers"** call-to-action. From there, the customer can explore the Featured Essentials section or use the navigation menu to enter a specific collection such as Accessories, Tops, Bottoms, Dresses, or Outerwear. Once a customer selects a product, the product page provides a large visual, product name, price, description, quantity controls, and purchasing options. This creates a relatively direct journey from homepage discovery to category browsing, product evaluation, and purchase.
+
+# CPP Farm Store Application Reflection
+
+For CPP Farm Store, the same customer-experience principles should be applied while reflecting the store's local identity and product assortment. The online storefront should make it immediately clear what products are available, organize products into intuitive categories, and use high-quality images and concise descriptions to support product evaluation. The homepage could highlight seasonal products, featured farm products, gifts, or other priority items, while clear calls-to-action could guide customers toward shopping and pickup information. Because CPP Farm Store serves a campus and local customer base, the online experience should also communicate practical information such as product availability, pickup options, location, and seasonal changes. A simple, mobile-friendly design would help customers move efficiently from discovery to purchase or pickup.
+
+# Conclusion
+
+The storefront improvements focused on three major customer-experience goals: making product merchandising clearer, creating stronger calls-to-action, and improving product presentation. The updated Featured Essentials section gives the homepage a more curated feel, the Shop Best Sellers CTA provides a clearer path into product discovery, and the enhanced product imagery makes individual products more visually engaging. Together, these changes create a more polished shopping experience and demonstrate how small design decisions can improve the customer journey.
+
+# Appendix
+
+GitHub Pages Website:
+
+GitHub Repository:
+
+## Assignment Evidence Files
+
+The following screenshots were used as evidence in this report:
+
+1.  `01_Homepage_Products_Before.png`
+2.  `02_Homepage_Featured_Essentials_After.png`
+3.  `03_Homepage_Hero_Before.png`
+4.  `04_Homepage_Hero_After.png`
+5.  `05_Accessories_Collection_Before.png`
+6.  `06_Accessories_Collection_After.png`
+7.  `07_Product_Page_Blazer_Before.png`
+8.  `08_Product_Page_Blazer_After.png`
+9.  `09_Product_Page_Dress_Before.png`
+10. `10_Product_Page_Dress_After.png`
